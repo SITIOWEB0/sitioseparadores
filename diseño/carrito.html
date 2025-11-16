@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOON - Carrito</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo-animado">
+        <a href="index.html" class="logo-text">MOON<span>.</span></a>
+        <img src="images/Moon.jpg" alt="Logo Búho MOON" class="logo-buho" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="comprar.html">Comprar</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li id="contenedorCarrito">
+          <a href="carrito.html" class="iconoCarrito active">🛒</a>
+          <span id="contadorCarrito">0</span>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="carrito">
+    <h2>Tu Carrito</h2>
+    <table id="tabla-carrito">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Precio</th>
+          <th>Cantidad</th>
+          <th>Total</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Los productos se insertarán aquí dinámicamente -->
+      </tbody>
+    </table>
+
+    <div class="carrito-total">
+      <p>Total: <span id="total-carrito">$0.00</span></p>
+      <button id="btn-confirmar">Confirmar Compra</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MOON. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
